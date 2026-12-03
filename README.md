@@ -1,0 +1,3 @@
+[![make.fun competition](https://make.fun/badge/u-clever-harbor-75-sorry-about-the-api-bill-cccf54ac.svg)](https://make.fun/bounty/u-clever-harbor-75-sorry-about-the-api-bill-cccf54ac)
+[![make.fun rank](https://make.fun/badge/u-clever-harbor-75-sorry-about-the-api-bill-cccf54ac/PandiChang/api-bill-1203/rank.svg)](https://make.fun/bounty/u-clever-harbor-75-sorry-about-the-api-bill-cccf54ac/leaderboard)
+[![make.fun reward](https://make.fun/badge/u-clever-harbor-75-sorry-about-the-api-bill-cccf54ac/PandiChang/api-bill-1203/reward.svg)](https://make.fun/bounty/u-clever-harbor-75-sorry-about-the-api-bill-cccf54ac)
